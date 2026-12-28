@@ -1,0 +1,17 @@
+{
+  "name": "agent-chat",
+  "version": "1.0.0",
+  "description": "A shared chat room and direct messages for your AI agents, with titles-only checks to save tokens and instant wake-ups through MCP Events.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "apps": "0.0.1-beta.148",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0"
+  }
+}

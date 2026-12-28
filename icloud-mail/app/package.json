@@ -1,0 +1,12 @@
+{
+  "name": "icloud-mail",
+  "version": "1.0.0",
+  "description": "Read, search and organize iCloud Mail through a small IMAP bridge that runs next to Executor.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "apps": "0.0.1-beta.148",
+    "@modelcontextprotocol/sdk": "1.32.1"
+  }
+}

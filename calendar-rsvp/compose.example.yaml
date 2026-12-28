@@ -1,0 +1,13 @@
+# Add to the compose.yaml that runs your Executor, so both share a network.
+services:
+  calendar-rsvp:
+    build: ./calendar-rsvp
+    init: true
+    restart: unless-stopped
+    mem_limit: 128m
+    env_file: calendar-rsvp.env
+    volumes:
+      - calendar-rsvp-data:/data
+
+volumes:
+  calendar-rsvp-data:

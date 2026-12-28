@@ -1,0 +1,11 @@
+{
+  "name": "calendar-rsvp",
+  "version": "1.0.0",
+  "description": "Makes meeting invitations from Google and Microsoft work in iCloud Calendar, through a small service that runs next to Executor.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

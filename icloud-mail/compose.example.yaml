@@ -1,0 +1,72 @@
+# Add to the compose.yaml that runs your Executor, so both share a network.
+services:
+  icloud-mail:
+    build: ./icloud-mail
+    init: true
+    restart: unless-stopped
+    mem_limit: 256m
+    # Only the tools listed here are exposed.
+    command:
+      - "supergateway"
+      - "--stdio"
+      - "imap-mcp-server"
+      - "--outputTransport"
+      - "streamableHttp"
+      - "--stateful"
+      - "--sessionTimeout"
+      - "1800000"
+      - "--port"
+      - "8000"
+      - "--healthEndpoint"
+      - "/healthz"
+      - "--tools"
+      - "imap_list_accounts"
+      - "--tools"
+      - "imap_list_folders"
+      - "--tools"
+      - "imap_folder_status"
+      - "--tools"
+      - "imap_get_unread_count"
+      - "--tools"
+      - "imap_get_latest_emails"
+      - "--tools"
+      - "imap_search_emails"
+      - "--tools"
+      - "imap_get_email"
+      - "--tools"
+      - "imap_find_email_by_message_id"
+      - "--tools"
+      - "imap_find_thread_messages"
+      - "--tools"
+      - "imap_download_attachment"
+      - "--tools"
+      - "imap_mark_as_read"
+      - "--tools"
+      - "imap_mark_as_unread"
+      - "--tools"
+      - "imap_flag_email"
+      - "--tools"
+      - "imap_unflag_email"
+      - "--tools"
+      - "imap_add_keyword"
+      - "--tools"
+      - "imap_remove_keyword"
+      - "--tools"
+      - "imap_move_email"
+      - "--tools"
+      - "imap_create_folder"
+      - "--tools"
+      - "imap_save_draft"
+      - "--tools"
+      - "imap_upload_file"
+      - "--tools"
+      - "imap_reply_to_email"
+      - "--tools"
+      - "imap_forward_email"
+      - "--tools"
+      - "imap_send_email"
+    volumes:
+      - icloud-mail-data:/home/node/.imap-mcp
+
+volumes:
+  icloud-mail-data:

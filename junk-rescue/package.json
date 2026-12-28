@@ -1,0 +1,11 @@
+{
+  "name": "junk-rescue",
+  "version": "1.0.0",
+  "description": "Watches your spam folders and moves real mail back to the inbox. Never deletes anything.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}
